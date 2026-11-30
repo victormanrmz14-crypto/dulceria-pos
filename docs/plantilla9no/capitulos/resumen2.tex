@@ -1,1 +1,9 @@
 \section*{Abstract}
+
+This project presents the development of Dulcería POS, a multi-tenant, mobile-friendly web application designed to support the daily operations of confectionery shops. Staff can access it through a phone, tablet, or desktop browser; it is not a native installable application. The project addresses fragmented information across sales, inventory, cash management, and reporting, as well as the need to keep different businesses' records isolated within a shared platform. The solution uses Laravel 12, PHP, Vue 3, Inertia.js, and MySQL, with role-based authentication and logical tenant separation.
+
+The application integrates point of sale, product catalog and inventory, receipts, sales history, cash movements and shift closing, reports, user administration, and business settings. It also provides a platform super-administrator panel and an authenticated REST API for products. Sales are recorded in a database transaction that validates current prices and stock, stores sale details, and updates inventory. Repository inspection confirms automated tests for authentication, user profiles, and administrative operations; these tests do not amount to comprehensive coverage of every business process.
+
+The main outcome is a single place to manage operations that might otherwise be recorded separately, with information available according to each user's role. Current limitations include the absence of bank payment processing, tax receipt issuance, supplier purchasing, and general accounting. The project provides a functional web foundation for confectionery shop management and a multi-tenant platform that can be extended, subject to broader acceptance testing and operational validation.
+
+\textbf{Keywords:} point of sale, confectionery shop, inventory, cash management, mobile-friendly web application, multi-tenant.

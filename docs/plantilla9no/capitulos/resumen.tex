@@ -1,1 +1,9 @@
 \section*{Resumen}
+
+Este proyecto presenta el desarrollo de Dulcería POS, una aplicación web multiempresa adaptable a dispositivos móviles, destinada a apoyar la operación diaria de dulcerías. El personal puede acceder desde el navegador de un teléfono, una tableta o una computadora; no se trata de una aplicación nativa instalable. La problemática abordada es la dispersión de información entre ventas, existencias, caja y reportes, así como la necesidad de proteger los datos de negocios distintos dentro de una plataforma compartida. La solución se desarrolló con Laravel 12, PHP, Vue 3, Inertia.js y MySQL, con autenticación por roles y separación lógica mediante tenants.
+
+El sistema integra punto de venta, catálogo e inventario, tickets, historial de ventas, movimientos y cortes de caja, reportes, administración de usuarios y configuración del negocio. También incluye un panel de superadministración y una API REST autenticada para productos. El registro de venta utiliza una transacción para validar precios y existencias, guardar el detalle y actualizar el stock. La revisión del repositorio confirma la existencia de pruebas automatizadas para autenticación, perfiles y operaciones administrativas; estas pruebas no representan cobertura integral de todos los procesos comerciales.
+
+El resultado centraliza operaciones que de otro modo podrían mantenerse en registros independientes y facilita la consulta de información por perfil. Como límites actuales, la aplicación no procesa pagos bancarios, no genera comprobantes fiscales ni incluye compras a proveedores o contabilidad general. Se concluye que la solución proporciona una base web funcional para la gestión de una dulcería y una plataforma multiempresa extensible, cuya evolución debe acompañarse de pruebas de aceptación y de una validación más amplia de los flujos operativos.
+
+\textbf{Palabras clave:} punto de venta, dulcería, inventario, caja, aplicación móvil web, multiempresa.
